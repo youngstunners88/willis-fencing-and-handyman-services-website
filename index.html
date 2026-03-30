@@ -3,215 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Willis Fencing and Handyman Services - Fence Installer in Jacksonville, FL</title>
-    <meta name="description" content="Willis Fencing and Handyman Services provides professional fence installer services in Jacksonville, FL. Call us at (386) 643-9545 for a free consultation.">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Willis Fencing And Handyman Services | Handyman Services in South Africa</title>
+    <meta name="description" content="Willis Fencing And Handyman Services provides professional handyman services in South Africa. Your Home, Our Care. Call now for a free quote!">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        :root { --primary:#2563eb; --primary-dark:#1d4ed8; --accent:#60a5fa; --text:#1a1a2e; --text-light:#4a4a6a; --bg:#fff; --bg-alt:#f8f9fc; --border:#e8e8f0; }
-        * { margin:0; padding:0; box-sizing:border-box; }
-        body { font-family:'Inter',sans-serif; color:var(--text); line-height:1.7; }
-        nav { position:fixed; top:0; width:100%; background:rgba(255,255,255,0.95); backdrop-filter:blur(10px); z-index:100; border-bottom:1px solid var(--border); }
-        .nav-inner { max-width:1200px; margin:0 auto; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; }
-        .logo { font-weight:800; font-size:1.5rem; color:var(--primary); text-decoration:none; }
-        .nav-links { display:flex; gap:2rem; list-style:none; }
-        .nav-links a { text-decoration:none; color:var(--text-light); font-weight:500; transition:color 0.3s; }
-        .nav-links a:hover { color:var(--primary); }
-        .nav-cta { background:var(--primary); color:#fff!important; padding:0.6rem 1.5rem; border-radius:50px; }
-        .nav-cta:hover { background:var(--primary-dark)!important; }
-        .hero { padding:8rem 2rem 5rem; background:linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color:#fff; text-align:center; position:relative; overflow:hidden; }
-        .hero::before { content:''; position:absolute; top:-50%; right:-20%; width:600px; height:600px; background:rgba(255,255,255,0.05); border-radius:50%; }
-        .hero h1 { font-size:3.2rem; font-weight:800; margin-bottom:1rem; max-width:800px; margin-left:auto; margin-right:auto; }
-        .hero p { font-size:1.25rem; opacity:0.9; max-width:600px; margin:0 auto 2rem; font-weight:300; }
-        .hero-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
-        .btn { display:inline-flex; align-items:center; gap:0.5rem; padding:1rem 2rem; border-radius:50px; font-weight:600; text-decoration:none; transition:all 0.3s; font-size:1rem; }
-        .btn-white { background:#fff; color:var(--primary); }
-        .btn-white:hover { transform:translateY(-2px); box-shadow:0 10px 30px rgba(0,0,0,0.15); }
-        .btn-outline { border:2px solid #fff; color:#fff; background:transparent; }
-        .btn-outline:hover { background:#fff; color:var(--primary); }
-        .stats { display:flex; justify-content:center; gap:4rem; padding:3rem 2rem; background:var(--bg-alt); }
-        .stat { text-align:center; }
-        .stat-num { font-size:2.5rem; font-weight:800; color:var(--primary); }
-        .stat-label { color:var(--text-light); font-size:0.9rem; }
-        section { padding:5rem 2rem; }
-        .container { max-width:1200px; margin:0 auto; }
-        .section-title { text-align:center; margin-bottom:3rem; }
-        .section-title h2 { font-size:2.2rem; font-weight:700; margin-bottom:0.5rem; }
-        .section-title p { color:var(--text-light); font-size:1.1rem; }
-        .services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:2rem; }
-        .service-card { background:#fff; padding:2.5rem; border-radius:16px; border:1px solid var(--border); transition:all 0.3s; }
-        .service-card:hover { transform:translateY(-5px); box-shadow:0 20px 40px rgba(0,0,0,0.08); }
-        .service-icon { width:60px; height:60px; background:linear-gradient(135deg, var(--primary), var(--accent)); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:1.5rem; font-size:1.5rem; color:#fff; }
-        .service-card h3 { font-size:1.3rem; margin-bottom:0.8rem; }
-        .service-card p { color:var(--text-light); }
-        .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; }
-        .about-img { background:linear-gradient(135deg, var(--primary), var(--accent)); border-radius:20px; height:400px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:4rem; }
-        .about-text h2 { font-size:2rem; margin-bottom:1rem; }
-        .about-text p { color:var(--text-light); margin-bottom:1.5rem; }
-        .about-list { list-style:none; }
-        .about-list li { padding:0.5rem 0; display:flex; align-items:center; gap:0.8rem; }
-        .about-list li i { color:var(--primary); }
-        .testimonials { background:var(--bg-alt); }
-        .testimonial-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:2rem; }
-        .testimonial-card { background:#fff; padding:2rem; border-radius:16px; border:1px solid var(--border); }
-        .stars { color:#fbbf24; margin-bottom:1rem; }
-        .testimonial-card p { color:var(--text-light); font-style:italic; margin-bottom:1rem; }
-        .reviewer { font-weight:600; }
-        .cta { background:linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color:#fff; text-align:center; padding:5rem 2rem; }
-        .cta h2 { font-size:2.5rem; margin-bottom:1rem; }
-        .cta p { opacity:0.9; margin-bottom:2rem; font-size:1.1rem; }
-        footer { background:var(--text); color:#ccc; padding:3rem 2rem; text-align:center; }
-        footer a { color:var(--accent); text-decoration:none; }
-        .footer-links { display:flex; justify-content:center; gap:2rem; margin-bottom:1.5rem; flex-wrap:wrap; }
-        .footer-links a { color:#ccc; }
-        .footer-links a:hover { color:#fff; }
-        .demo-banner { position:fixed; bottom:0; width:100%; background:#1a1a2e; color:#fff; text-align:center; padding:0.8rem; font-size:0.9rem; z-index:200; }
-        .demo-banner a { color:var(--accent); font-weight:600; text-decoration:none; }
-        @media (max-width:768px) {
-            .hero h1 { font-size:2rem; }
-            .stats { flex-direction:column; gap:1.5rem; }
-            .about-grid { grid-template-columns:1fr; }
-            .nav-links { display:none; }
-        }
+        :root { --primary: #2D3436; --secondary: #636E72; --accent: #E84393; --dark: #1E272E; --light: #F5F6FA; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; line-height: 1.6; color: #333; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        nav { position: fixed; top: 0; width: 100%; padding: 1rem 5%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 2px solid var(--primary); z-index: 1000; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: var(--dark); text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+        .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 120px 5% 80px; background: linear-gradient(135deg, var(--light) 0%, #fff 100%); position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 600px; height: 600px; background: var(--primary); opacity: 0.05; border-radius: 50%; }
+        .hero-content { max-width: 800px; position: relative; z-index: 1; }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); color: var(--dark); margin-bottom: 1rem; }
+        .hero-subtitle { font-size: 1.5rem; color: var(--primary); margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.2rem; color: #666; margin-bottom: 2rem; }
+        .cta-button { display: inline-block; padding: 1rem 2.5rem; background: var(--primary); color: white; text-decoration: none; border-radius: 50px; font-weight: 600; transition: all 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        .cta-button:hover { background: var(--dark); transform: translateY(-2px); }
+        .services { padding: 5rem 5%; background: #fff; }
+        .section-title { text-align: center; font-size: 2.5rem; color: var(--dark); margin-bottom: 3rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .service-card { padding: 2rem; border-radius: 15px; background: var(--light); transition: all 0.3s; text-align: center; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .service-card i { font-size: 3rem; color: var(--primary); margin-bottom: 1rem; }
+        .service-card h3 { color: var(--dark); margin-bottom: 0.5rem; }
+        .about { padding: 5rem 5%; background: var(--light); }
+        .about-content { max-width: 1000px; margin: 0 auto; text-align: center; }
+        .about h2 { color: var(--dark); margin-bottom: 1.5rem; }
+        .about p { font-size: 1.1rem; color: #555; margin-bottom: 1rem; }
+        .contact { padding: 5rem 5%; background: var(--dark); color: white; text-align: center; }
+        .contact h2 { margin-bottom: 2rem; }
+        .contact-info { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin-top: 2rem; }
+        .contact-item { display: flex; align-items: center; gap: 0.5rem; }
+        .contact-item i { color: var(--accent); font-size: 1.5rem; }
+        footer { padding: 2rem 5%; background: #1a1a1a; color: #999; text-align: center; }
+        footer a { color: var(--accent); text-decoration: none; }
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 2rem; } .contact-info { flex-direction: column; gap: 1rem; } }
     </style>
 </head>
 <body>
     <nav>
-        <div class="nav-inner">
-            <a href="#" class="logo">Willis Fencing and Handyman Services</a>
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#reviews">Reviews</a></li>
-                <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
-            </ul>
-        </div>
+        <a href="#" class="logo">Willis Fencing And Handyman Services</a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </nav>
-
     <section class="hero">
-        <h1>Professional Fence Installer Services in Jacksonville, FL</h1>
-        <p>Trusted by Jacksonville residents for reliable, high-quality fence installer services. Licensed, insured, and ready to help.</p>
-        <div class="hero-btns">
-            <a href="tel:+13866439545" class="btn btn-white"><i class="fas fa-phone"></i> Call (386) 643-9545</a>
-            <a href="#services" class="btn btn-outline"><i class="fas fa-arrow-down"></i> Our Services</a>
+        <div class="hero-content">
+            <h1>Willis Fencing And Handyman Services</h1>
+            <p class="hero-subtitle">Your Home, Our Care</p>
+            <p>Professional handyman services in South Africa. Quality workmanship, reliable service, competitive prices.</p>
+            <a href="#contact" class="cta-button">Get a Free Quote</a>
         </div>
     </section>
-
-    <div class="stats">
-        <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Years of Experience</div></div>
-        <div class="stat"><div class="stat-num">1500+</div><div class="stat-label">Happy Customers</div></div>
-        <div class="stat"><div class="stat-num">4.8</div><div class="stat-label">Star Rating</div></div>
-    </div>
-
-    <section id="services">
-        <div class="container">
-            <div class="section-title">
-                <h2>Our Services</h2>
-                <p>Professional solutions tailored to your needs</p>
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>General Repairs</h3>
+                <p>Professional general repairs with quality guarantee.</p>
             </div>
-            <div class="services-grid">
-
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-check-circle"></i></div>
-                    <h3>Wood Fencing</h3>
-                    <p>Professional wood fencing services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-star"></i></div>
-                    <h3>Vinyl Fencing</h3>
-                    <p>Professional vinyl fencing services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Chain Link</h3>
-                    <p>Professional chain link services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-cog"></i></div>
-                    <h3>Iron Fencing</h3>
-                    <p>Professional iron fencing services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-handshake"></i></div>
-                    <h3>Fence Repair</h3>
-                    <p>Professional fence repair services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
-                    <h3>Gate Installation</h3>
-                    <p>Professional gate installation services delivered with quality workmanship. Serving Jacksonville and surrounding areas.</p>
-                </div>
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Painting</h3>
+                <p>Professional painting with quality guarantee.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Furniture Assembly</h3>
+                <p>Professional furniture assembly with quality guarantee.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Door/Window Repairs</h3>
+                <p>Professional door/window repairs with quality guarantee.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Maintenance</h3>
+                <p>Professional maintenance with quality guarantee.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>Renovations</h3>
+                <p>Professional renovations with quality guarantee.</p>
             </div>
         </div>
     </section>
-
-    <section id="about" style="background:var(--bg-alt);">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-img"><i class="fas fa-border-all"></i></div>
-                <div class="about-text">
-                    <h2>Why Choose Willis Fencing and Handyman Services?</h2>
-                    <p>Willis Fencing and Handyman Services has been proudly serving Jacksonville, FL and the surrounding communities with top-quality fence installer services. Our team of experienced professionals is committed to delivering exceptional results on every project, big or small.</p>
-                    <ul class="about-list">
-                        <li><i class="fas fa-check-circle"></i> Licensed &amp; Fully Insured</li>
-                        <li><i class="fas fa-check-circle"></i> Serving Jacksonville, FL and nearby areas</li>
-                        <li><i class="fas fa-check-circle"></i> Free Estimates Available</li>
-                        <li><i class="fas fa-check-circle"></i> Satisfaction Guaranteed</li>
-                        <li><i class="fas fa-check-circle"></i> Competitive Pricing</li>
-                        <li><i class="fas fa-check-circle"></i> Emergency Services Available</li>
-                    </ul>
-                </div>
-            </div>
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Willis Fencing And Handyman Services</h2>
+            <p>Welcome to Willis Fencing And Handyman Services, your trusted handyman service provider in South Africa. With years of experience and a commitment to excellence, we deliver top-quality services that exceed expectations.</p>
+            <p>Our team of skilled professionals is dedicated to providing reliable, efficient, and affordable solutions for all your handyman needs.</p>
         </div>
     </section>
-
-    <section id="reviews" class="testimonials">
-        <div class="container">
-            <div class="section-title">
-                <h2>What Our Customers Say</h2>
-                <p>Real reviews from satisfied clients</p>
-            </div>
-            <div class="testimonial-grid">
-
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Excellent fence installer service! Professional, on time, and great quality work. Highly recommend Willis Fencing and Handyman Services!"</p>
-                    <div class="reviewer">Happy Customer</div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Best fence installer in Jacksonville. Fair pricing and outstanding workmanship. Will definitely use again."</p>
-                    <div class="reviewer">Local Resident</div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Called for an emergency and they responded quickly. Very professional and did an amazing job. Five stars all around!"</p>
-                    <div class="reviewer">Satisfied Client</div>
-                </div>
-            </div>
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Ready to get started? Contact us today for a free consultation!</p>
+        <div class="contact-info">
+            <div class="contact-item"><i class="fas fa-phone"></i><span>Call for Quote</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>info@willisfencingandhandymanserviceswebsite.co.za</span></div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>South Africa</span></div>
         </div>
     </section>
-
-    <section id="contact" class="cta">
-        <h2>Ready to Get Started?</h2>
-        <p>Contact Willis Fencing and Handyman Services today for a free estimate</p>
-        <a href="tel:+13866439545" class="btn btn-white"><i class="fas fa-phone"></i> Call Now: (386) 643-9545</a>
-        <p style="margin-top:1.5rem; opacity:0.7;"><i class="fas fa-map-marker-alt"></i> 2813 Appalachee Way, Jacksonville, FL 32224</p>
-    </section>
-
     <footer>
-        <div class="footer-links">
-            <a href="#services">Services</a>
-            <a href="#about">About Us</a>
-            <a href="#reviews">Reviews</a>
-            <a href="#contact">Contact</a>
-        </div>
-        <p>&copy; 2026 Willis Fencing and Handyman Services. All Rights Reserved.</p>
-        <p style="margin-top:0.5rem; font-size:0.85rem; opacity:0.7;">2813 Appalachee Way, Jacksonville, FL 32224</p>
+        <p>&copy; 2026 Willis Fencing And Handyman Services. All rights reserved. | Professional handyman services in South Africa</p>
     </footer>
-
-    <div class="demo-banner">
-        &#x1F680; <strong>DEMO:</strong> This professional website was created for Willis Fencing and Handyman Services — Claim your site today!
-    </div>
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
 </body>
 </html>
